@@ -1,12 +1,11 @@
 "use strict";
 
-self.cacheKey = "v9";
+self.cacheKey = "v10";
 self.toCache = [
   "/img/arrow.svg",
   "/img/checker.svg",
   "/img/chat.svg",
   "/img/participate.svg",
-  "/img/x.svg",
   "/validator/",
   "/faq",
   "/chat",
